@@ -3733,6 +3733,39 @@ chance the sonar missed, each against back and forth. Four runs each.
 **Limits.** The one-way run starts when the aircraft reaches the line, not after the 1928 call. Chances
 beforehand are not measured. Four runs per case; the multipliers are stable to about a tenth.
 
+## 85. A turn that comes late
+
+`late_turn.py`, `out/late_turn.json`. The model gained two switches for it (`hold_after`, `commit` in
+`where.py`); with neither set it runs exactly as before.
+
+Sections 81 and 84 test a one-way run that starts when the aircraft reaches the line. An independent study
+in the open challenge (Vermilion 2, R402 to R406) asked a different question: an aircraft that searches back
+and forth and only later stops turning. This repeats it with the model here. Strength 5 inside 87 nm, four
+runs each, everything else as in section 81. Endings off the map count as unseen and unsearched.
+
+| the last leg | tests | all together | of what remains, beyond 140 nm | in the first 40 squares | in the first 7 |
+|---|---|---|---|---|---|
+| turning back and forth to the end | x1.00 | x1.00 | 3.1% | 36.7% | 7.6% |
+| holds its heading after the last call (2013 GMT) | x0.97 | x1.19 | 29.1% | 20.7% | 3.8% |
+| takes 337 (north) at 2000 GMT and keeps it | x0.88 | x1.12 | 38.4% | 19.0% | 1.5% |
+| takes 157 (south) at 2000 GMT and keeps it | x0.95 | x1.21 | 24.5% | 18.6% | 5.1% |
+| one way north from reaching the line | x0.01 | x0.02 | 50.5% | 9.9% | 0.0% |
+| one way south from reaching the line | x0.26 | x0.38 | 44.1% | 2.4% | 0.3% |
+
+**What it shows.**
+- The verdict against a one-way run north (sections 81, 84) is a verdict against an early one. Taken at
+  2000 GMT, north passes the tests at x0.88 and south at x0.95.
+- A leg held after the last call passes as well as turning to the end. The radio tests stop at 2013 GMT,
+  so no reading of strength 5 can rule it out; only the fuel and the silence bear on it.
+- If the aircraft did stop turning, three tenths of what remains lies more than 140 nm from Howland and
+  the first 40 squares hold about a fifth, not 37%.
+- These figures agree with Vermilion 2's independent model (29.6% beyond 140 nm and 20.5% in the first 40
+  squares for the held heading; x0.90 and x0.95 for the two turns at 2000).
+
+**Limits.** Nothing in the record says the aircraft stopped turning, or when. The size of the effect is set
+by the fuel left at the last call, which was not measured. "All together" comes out above 1 because long
+legs end on ground nobody watched or searched, not because the record favours them.
+
 ## Rerun
 
     pip install -r requirements.txt

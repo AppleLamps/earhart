@@ -132,16 +132,17 @@ south end of her line that ever dries. That is why we say 10% and not zero.
   taken to be USS Ontario. A British steamer's logbook puts that steamer 60 nm from Nauru at that minute,
   and shipping notices identify it as very probably the Myrtlebank. Which of the two she saw is still open,
   and it changes the fuel picture. (flight-model)
-- **A one-way run north is out.** If she turned north and never turned back, only about 1 flight in 100
-  fits the record. (Sections 81, 84)
+- **A one-way run north from the start is out.** If she turned north the moment she reached her line and
+  never turned back, only about 1 flight in 100 fits the record. A turn north late in the search is a
+  different matter: taken at 2000 GMT, it fits nearly as well as a turn south. (Sections 81, 84, 85)
 
 ## What could prove us wrong
 
 - **She ran one way south and never turned back.** Then she is 75 to 210 nm south-south-east of Howland,
   on seabed nobody has searched. With her radio heard at full strength out to 87 nm, the record counts
-  about 3 to 1 against it. It dies completely if her
-  radio was heard at full strength only inside 60 nm. We give it 15% to 20%, which is a judgement.
-  (Section 84)
+  about 3 to 1 against it. A radio range under 60 nm rules out this early run. It does not rule out a
+  straight leg begun after her last call, which the radio evidence cannot reach. We give it 15% to 20%,
+  which is a judgement. (Sections 84, 85)
 - **The navigator did not allow for the wind on the line.** Then she drifted west, and half of what
   remains lies 40 to 75 nm west of Howland, beyond all the charted sonar. Her own position report earlier
   in the flight gave a wind, so we think he was tracking it. (Section 81)
@@ -189,6 +190,7 @@ pip install -r requirements.txt
 |---|---|---|
 | `python3 evidence.py && python3 flank.py` | The one-way and wind-drift cases against the record | 81 |
 | `python3 oneway.py` | Where a one-way run south would end, under each radio reading | 84 |
+| `python3 late_turn.py` | A late turn, or a heading held after the last call, against the record | 85 |
 
 `plan.py`, `plan_all.py` and `voi.py` keep their simulated maps in `out/*_maps.npz`. Delete those files
 first if you want every flight flown again from scratch.

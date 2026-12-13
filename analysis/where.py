@@ -294,9 +294,12 @@ def simulate(along, P, rng, E):
     while t < 27.0:
         fly = (t >= t_arr) & (t < t_end)
         if P["reversals"]:
-            turn = fly & (t >= next_turn)
+            turn = fly & (t >= next_turn) & (t < P.get("hold_after", 99.0))   # hold_after: no turns from this hour on
             direction = np.where(turn, -direction, direction)
             next_turn = np.where(turn, t + rng.gamma(4.0, leg / 4.0), next_turn)
+        late = P.get("commit")                             # (hour, +1 for 337 or -1 for 157): every aircraft takes that way then
+        if late is not None and late[0] <= t < late[0] + dt:
+            direction = np.full(n, float(late[1]))
         step = np.where(fly, dt, 0.0)
         pos = pos + (step * (direction * v + w_along))[:, None] * U337 + (step * drift)[:, None] * U067
         dh = np.hypot(pos[:, 0], pos[:, 1])

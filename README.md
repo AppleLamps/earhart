@@ -10,14 +10,14 @@ It was not Gardner Island (Nikumaroro). We took the main pillars of the castaway
 against physical data. They did not hold.
 
 And here is the part that surprised us. Every published sonar search has gone west. 97% of the seabed
-they covered lies west of Howland. All of it came up empty. No published search has touched the east side.
+they covered lies west of Howland. All of it came up empty. No broadly published search has touched the east side.
 
 ![The seven most likely squares](analysis/out/top7.png)
 
 *The seven squares we would search first. Grey is seabed already covered by sonar. Purple is how likely each
 spot is after counting the searches that found nothing.*
 
-To be straight about it: we have not found the plane. Nobody has. Finding it takes a ship and a sonar. What
+We have not found the plane. Finding it takes a ship and a sonar. What
 this repository gives you is the strongest case we could build from public data for where to send that
 ship, the reasons the popular alternative fails, and every script you need to check us.
 
@@ -136,8 +136,6 @@ south end of her line that ever dries. That is why we say 10% and not zero.
   fits the record. (Sections 81, 84)
 
 ## What could prove us wrong
-
-We would rather tell you than have you find out.
 
 - **She ran one way south and never turned back.** Then she is 75 to 210 nm south-south-east of Howland,
   on seabed nobody has searched. With her radio heard at full strength out to 87 nm, the record counts

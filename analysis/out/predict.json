@@ -1,0 +1,175 @@
+{
+ "grid_nm": 2.0,
+ "densest_10nm_square": {
+  "lat": 1.957,
+  "lon": -177.3,
+  "nm_from_howland": 80.3,
+  "bearing": 329,
+  "share_pct": 0.98,
+  "across_line_nm": -10.8,
+  "along_line_nm": 79.5
+ },
+ "densest_20nm_square": {
+  "lat": 2.023,
+  "lon": -177.367,
+  "nm_from_howland": 85.8,
+  "bearing": 328,
+  "share_pct": 3.4
+ },
+ "densest_30nm_square": {
+  "lat": 2.09,
+  "lon": -177.4,
+  "nm_from_howland": 90.2,
+  "bearing": 329,
+  "share_pct": 6.6
+ },
+ "sq_nm_holding": {
+  "10%": 1184,
+  "25%": 3504,
+  "50%": 9052,
+  "90%": 33636
+ },
+ "shares_pct": {
+  "east_of_howland_meridian_before_searches": 31.2,
+  "east_of_howland_meridian_now": 39.4,
+  "east_of_the_157_337_line_now": 43.1,
+  "within_30nm_now": 10.7,
+  "within_90nm_now": 61.9,
+  "east_strip_5_to_30nm_east_of_line_40S_to_80N": 14.6,
+  "north_west_rim_beyond_70nm_NNW": 22.2
+ },
+ "consensus_first_square": {
+  "rank": 1,
+  "lat": 1.135,
+  "lon": -176.484,
+  "nm_from_howland": 21.2,
+  "bearing": 22,
+  "in_the_best_4000_sq_nm_of_how_many_variants": 38,
+  "share_pct_lower_quartile": 0.97,
+  "share_pct_median": 1.21,
+  "share_pct_most": 3.29,
+  "in_section_79_first_20": true
+ },
+ "consensus_first_ten": [
+  {
+   "rank": 1,
+   "lat": 1.135,
+   "lon": -176.484,
+   "nm_from_howland": 21.2,
+   "bearing": 22,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 38,
+   "share_pct_lower_quartile": 0.97,
+   "share_pct_median": 1.21,
+   "share_pct_most": 3.29,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 2,
+   "lat": 0.172,
+   "lon": -176.619,
+   "nm_from_howland": 38.1,
+   "bearing": 180,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 38,
+   "share_pct_lower_quartile": 0.91,
+   "share_pct_median": 1.12,
+   "share_pct_most": 2.59,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 3,
+   "lat": 0.019,
+   "lon": -176.554,
+   "nm_from_howland": 47.4,
+   "bearing": 175,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 38,
+   "share_pct_lower_quartile": 0.91,
+   "share_pct_median": 1.11,
+   "share_pct_most": 2.07,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 4,
+   "lat": 0.981,
+   "lon": -176.419,
+   "nm_from_howland": 15.8,
+   "bearing": 49,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 38,
+   "share_pct_lower_quartile": 0.85,
+   "share_pct_median": 1.08,
+   "share_pct_most": 3.28,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 5,
+   "lat": 0.828,
+   "lon": -176.354,
+   "nm_from_howland": 15.8,
+   "bearing": 85,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 38,
+   "share_pct_lower_quartile": 0.85,
+   "share_pct_median": 1.02,
+   "share_pct_most": 3.15,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 6,
+   "lat": 0.674,
+   "lon": -176.289,
+   "nm_from_howland": 21.2,
+   "bearing": 112,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 37,
+   "share_pct_lower_quartile": 0.79,
+   "share_pct_median": 1.01,
+   "share_pct_most": 3.17,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 7,
+   "lat": 1.288,
+   "lon": -176.549,
+   "nm_from_howland": 29.2,
+   "bearing": 8,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 37,
+   "share_pct_lower_quartile": 0.75,
+   "share_pct_median": 0.92,
+   "share_pct_most": 1.84,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 8,
+   "lat": 1.353,
+   "lon": -176.396,
+   "nm_from_howland": 35.4,
+   "bearing": 22,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 35,
+   "share_pct_lower_quartile": 0.78,
+   "share_pct_median": 1.02,
+   "share_pct_most": 2.25,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 9,
+   "lat": 1.2,
+   "lon": -176.331,
+   "nm_from_howland": 29.2,
+   "bearing": 36,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 35,
+   "share_pct_lower_quartile": 0.75,
+   "share_pct_median": 1.0,
+   "share_pct_most": 2.19,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 10,
+   "lat": 1.046,
+   "lon": -176.266,
+   "nm_from_howland": 25.5,
+   "bearing": 56,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 35,
+   "share_pct_lower_quartile": 0.77,
+   "share_pct_median": 0.99,
+   "share_pct_most": 2.1,
+   "in_section_79_first_20": true
+  }
+ ]
+}

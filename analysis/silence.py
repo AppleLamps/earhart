@@ -116,7 +116,26 @@ def main():
         surv *= 1 - p
         rows.append(dict(slot="%02d%02d" % (hh, mm), chance_a_call_is_logged=round(p, 2), chance_of_silence_if_still_flying_in_range=round(surv, 3)))
         print("  still flying and in range through %02d%02d: silence has chance %.3f" % (hh, mm, surv))
-    json.dump(dict(calls_logged=times, slots=slots, chance_of_call_quarter_past=round(p15, 2), chance_of_call_quarter_to=round(p45, 2),
+    # The 6210 channel itself.  At 2013 the aircraft said it would repeat its message on 6210.  The Itasca listened
+    # there at 2014, told the aircraft at 2017 that she did not hear it on 6210, and logged nil on both at 2018.  The
+    # aircraft was then at strength 5 on 3105 a few minutes before, so it was close and flying.  Either it did not
+    # send on 6210 as it said it would, or what it sent on 6210 did not reach the Itasca's log.  That window is the
+    # only test of this transmitter on 6210 at this receiver, and it failed.  Every later silent slot on 6210 is
+    # therefore not independent of it: if the channel did not work at 2014 it did not work at 2115 either.
+    # Prior that the channel worked, W0 (0.5 central, 0.3 and 0.7 as variants); chance the announced repeat was sent
+    # in 2013-2018, the quarter-past rate p15; chance it was logged, LISTEN_SLOTS.
+    dead = {}
+    for w0 in (0.3, 0.5, 0.7):
+        s_work = 1 - p15 * LISTEN_SLOTS
+        q = (1 - w0) / ((1 - w0) + w0 * s_work)
+        dead["prior channel works %.1f" % w0] = dict(chance_silent_2014_2018_if_working=round(s_work, 3), chance_channel_dead=round(q, 2),
+                                                     silence_through_2115_if_flying=round(q + (1 - q) * rows[1]["chance_of_silence_if_still_flying_in_range"], 3),
+                                                     silence_through_2315_if_flying=round(q + (1 - q) * surv, 3))
+    print("\nthe 6210 channel, from the silent window 2014 to 2018 (aircraft close and flying):")
+    for k, v in dead.items():
+        print("  %s: dead with chance %.2f; silence if still flying, through 2115 %.3f, through 2315 %.3f" % (
+            k, v["chance_channel_dead"], v["silence_through_2115_if_flying"], v["silence_through_2315_if_flying"]))
+    json.dump(dict(dead_channel=dead, calls_logged=times, slots=slots, chance_of_call_quarter_past=round(p15, 2), chance_of_call_quarter_to=round(p45, 2),
                    whole_night=dict(slots=night, chance_of_call_quarter_past=round(q15, 2), chance_of_call_quarter_to=round(q45, 2), silence=rows_n),
                    watch_after_2013=by, longest_gap_minutes=max(gaps)[0], silence=rows,
                    first_entries_naming_6210=[dict(gmt=r["gmt"], literal=r["literal"][:160]) for r in first6210]),

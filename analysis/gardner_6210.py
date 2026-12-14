@@ -135,6 +135,11 @@ def main():
         out["skip"].append(dict(f107=round(f107), lowest_foF2_MHz=round(lo, 1), skip_zone=bool(lo < 6.21)))
         print("  F10.7 %3d: lowest foF2 %.1f MHz -> %s" % (f107, lo, "skip zone possible" if lo < 6.21 else "no skip zone at any distance"))
     out["chance_of_silence_if_calling_on_6210_to_gardner"] = round(surv, 4)
+    # Corrected: those slots are not independent.  The same channel was silent at 2014-2018 with the aircraft close
+    # (silence.py, dead_channel), so the silence after it is mostly explained by a channel that did not work.
+    dead = json.load(open(os.path.join(O, "silence.json")))["dead_channel"]
+    out["chance_of_silence_with_the_channel_test"] = {k: round(v["chance_channel_dead"] + (1 - v["chance_channel_dead"]) * surv, 3) for k, v in dead.items()}
+    print("\nwith the 2014-2018 silence counted (channel dead with chance q): " + ", ".join("%s -> %.2f" % (k, v) for k, v in out["chance_of_silence_with_the_channel_test"].items()))
     alt = 1.0
     for t, p in SLOTS:
         if t > 20.75:                                      # the 2045 slot is inside ground-wave range anyway

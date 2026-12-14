@@ -112,10 +112,10 @@ there. We tested each pillar.
 | She landed on the reef at low tide | Low water that day was at 1750 GMT, before her last message at 2013. From about 2110 GMT no 300 m stretch of reef anywhere on the atoll was bare. Across 36 combinations of reef height, tide timing and sea level, no arrival the fuel allows finds a usable reef. | 1, 2, 5 to 7, 13 |
 | The bones found in 1940 were hers | The 2018 study gave odds of 84 to 154 in favour. It treated her estimated bone lengths as exact. Put in the uncertainty and the odds fall to about 1 to 20. The bones fit an average European man. | 44 |
 | Radio bearings pointed at Gardner | The same direction finder was aimed at the cutter Itasca, whose position is known. It was 19 and 36 degrees wrong, which is 580 and 860 nm off target. It could not tell Gardner from the Itasca. | 29, 43 |
-| The "281 north" message came from Gardner | By its proponents' own figure it had a 0.6% chance of being heard from there. In that same hour the Itasca first keyed a call containing the words KHAQQ, HOWLAND and NORTH, from a position bearing 281 degrees from Howland. | 15, 48, 51 |
+| The "281 north" message came from Gardner | By its proponents' own figure it had a 0.6% chance of being heard from there. In that same hour the Itasca first keyed a call containing the words KHAQQ, HOWLAND and NORTH, and asked whether the aircraft was north or south of Howland. The message says north; Gardner is south. | 15, 48, 51 |
 | Listeners heard her describe her situation | Of 47 credible receptions by professionals (ships, Navy, Coast Guard, Pan American), one says where she was or what state she was in. Of 10 by home listeners, six do, from 3,900 to 6,300 nm away. The one that names a reef came a day after "coral reef" was in the newspapers. | 49, 50 |
 | She flew on to Gardner after her last call | She said she was switching to 6210 kHz. An aircraft heading for Gardner and calling on schedule would have been heard by the Itasca. The chance of three silent hours is 0.7%. | 57 |
-| She had the fuel | She reaches Gardner in 29% to 49% of simulated flights. | flight-model |
+| She had the fuel | She reaches Gardner in 29% to 49% of simulated flights. This one does not count against Gardner: the flight was feasible. | flight-model |
 
 In fairness, two things still point Gardner's way. The number 281 matches Gardner's distance from the
 equator, which happens by chance 2% to 8% of the time. And the reef there is the only surface near the

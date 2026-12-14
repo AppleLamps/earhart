@@ -1,4 +1,24 @@
 {
+ "dead_channel": {
+  "prior channel works 0.3": {
+   "chance_silent_2014_2018_if_working": 0.28,
+   "chance_channel_dead": 0.89,
+   "silence_through_2115_if_flying": 0.912,
+   "silence_through_2315_if_flying": 0.893
+  },
+  "prior channel works 0.5": {
+   "chance_silent_2014_2018_if_working": 0.28,
+   "chance_channel_dead": 0.78,
+   "silence_through_2115_if_flying": 0.82,
+   "silence_through_2315_if_flying": 0.783
+  },
+  "prior channel works 0.7": {
+   "chance_silent_2014_2018_if_working": 0.28,
+   "chance_channel_dead": 0.6,
+   "silence_through_2115_if_flying": 0.676,
+   "silence_through_2315_if_flying": 0.607
+  }
+ },
  "calls_logged": [
   "1744",
   "1745",

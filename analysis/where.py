@@ -124,13 +124,17 @@ EXTRA.update(EASTWEST)
 # Section 56: the silence.  The Itasca logged a watch on 3105 and 6210 from 2014 GMT on and heard nothing.  Over the
 # last three hours the aircraft was heard at 3 of 3 quarter-past slots and 1 of 3 quarter-to slots (rule of succession:
 # 0.8 and 0.4).  The fuel is left to the endurance model alone (no share forced to end soon).
-SIL = (0.8, 0.4, 0.9, 150.0)
+# Corrected: the slots share one channel, and that channel was already silent at 2014-2018 with the aircraft close
+# (silence.py, "dead_channel"): with an even prior it was dead with chance 0.78 (0.60 and 0.89 as the prior is 0.7, 0.3).
+DEAD = 0.78
+SIL = (0.8, 0.4, 0.9, 150.0, DEAD)
 SILENCE = {
     "no silence test, endurance model alone": dict(soon_share=0.0),
     "silence": dict(soon_share=0.0, silence=SIL),
-    "silence, half as likely to call": dict(soon_share=0.0, silence=(0.4, 0.2, 0.9, 150.0)),
-    "silence, audible only to 100 nm": dict(soon_share=0.0, silence=(0.8, 0.4, 0.9, 100.0)),
-    "silence, audible to 200 nm": dict(soon_share=0.0, silence=(0.8, 0.4, 0.9, 200.0)),
+    "silence, half as likely to call": dict(soon_share=0.0, silence=(0.4, 0.2, 0.9, 150.0, DEAD)),
+    "silence, audible only to 100 nm": dict(soon_share=0.0, silence=(0.8, 0.4, 0.9, 100.0, DEAD)),
+    "silence, audible to 200 nm": dict(soon_share=0.0, silence=(0.8, 0.4, 0.9, 200.0, DEAD)),
+    "silence, slots independent (as first published)": dict(soon_share=0.0, silence=(0.8, 0.4, 0.9, 150.0, 0.0)),
     "silence, within 87 nm": dict(soon_share=0.0, silence=SIL, s5_window=(0.0, 87.0, "all")),
     "silence, within 87 nm, sun glare": dict(soon_share=0.0, silence=SIL, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0)),
     "silence, within 87 nm, sun glare, line -20 nm": dict(soon_share=0.0, silence=SIL, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_mean=-20.0),
@@ -141,17 +145,20 @@ SILENCE = {
 # Section 58: everything tested so far in one map.  Section 57: by day 6210 kHz came back down at every distance,
 # so the silence is applied at any range.  The side is unknown (section 55): the spread across the line is widened
 # from 10 nm to 18 (10 of measurement and 15 of unknown offset).
-ANY = (0.8, 0.4, 0.9, 2000.0)
+ANY = (0.8, 0.4, 0.9, 2000.0, DEAD)
 CONS = {
     "consolidated": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
     "consolidated, side spread 10 nm": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0)),
     "consolidated, within 100 nm": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 100.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
     "consolidated, no radio range": dict(soon_share=0.0, silence=ANY, glare=(20.0, 8.0), across_sd=18.0),
-    "consolidated, half as likely to call": dict(soon_share=0.0, silence=(0.4, 0.2, 0.9, 2000.0), s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
+    "consolidated, half as likely to call": dict(soon_share=0.0, silence=(0.4, 0.2, 0.9, 2000.0, DEAD), s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
     "consolidated, no glare": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), across_sd=18.0),
     "consolidated, one way north": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0, reversals=False, first_north=1.0),
     "consolidated, one way south": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0, reversals=False, first_north=0.0),
-    "consolidated, call rates from the whole night": dict(soon_share=0.0, silence=(0.78, 0.25, 0.9, 2000.0), s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
+    "consolidated, call rates from the whole night": dict(soon_share=0.0, silence=(0.78, 0.25, 0.9, 2000.0, DEAD), s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
+    "consolidated, channel dead 0.60": dict(soon_share=0.0, silence=(0.8, 0.4, 0.9, 2000.0, 0.60), s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
+    "consolidated, channel dead 0.89": dict(soon_share=0.0, silence=(0.8, 0.4, 0.9, 2000.0, 0.89), s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
+    "consolidated, slots independent (as first published)": dict(soon_share=0.0, silence=(0.8, 0.4, 0.9, 2000.0, 0.0), s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
     "consolidated, silence heard only to 150 nm": dict(soon_share=0.0, silence=SIL, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
 }
 SILENCE.update(CONS)
@@ -332,10 +339,14 @@ def simulate(along, P, rng, E):
             r0 = r1 / 3.0
         w *= 1.0 - p_ * np.clip((r1 - cpa) / (r1 - r0), 0, 1)
     if P["silence"] is not None:
-        p15, p45, listen, rng_nm = P["silence"]
+        p15, p45, listen, rng_nm = P["silence"][:4]
+        dead = P["silence"][4] if len(P["silence"]) > 4 else 0.0
+        heard_never = np.ones(n)
         for ts, quarter_to in SLOTS:
             up, d_ = sl[ts]
-            w *= np.where(up & (d_ <= rng_nm), 1.0 - (p45 if quarter_to else p15) * listen, 1.0)
+            heard_never *= np.where(up & (d_ <= rng_nm), 1.0 - (p45 if quarter_to else p15) * listen, 1.0)
+        # the slots are not independent: if the 6210 channel failed at 2014-2018 (silence.py) it failed for all of them
+        w *= dead + (1.0 - dead) * heard_never
     margin = P["strength_margin_db"] or 0.0
     radio = np.all([(E(s5[ts]) - E(d1815)) >= margin for ts in T_S5], axis=0)
     return end, w, dict(radio_pass=float(radio.mean()), t_hist=np.histogram(t_end, bins=T_BINS, weights=w)[0] / n)

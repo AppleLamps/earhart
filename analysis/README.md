@@ -80,7 +80,9 @@ the working is in brackets.
 - The 2018 study that matched the 1940 bones to Earhart reproduces on a public skeleton file: her estimated
   bone lengths are closer to the bones than all but 4 of 1,415 skeletons. But its likelihood ratio of 84 to
   154 treats her estimated lengths as exact. With the paper's own error on the tibia and 3 to 15 mm on the two
-  arm bones, the ratio is about 1 to 20, and 1 to 12 against a European man. The bones are those of an average
+  arm bones, the ratio falls to between 1.5 and 21 to 1 in her favour, and between 1 and 12 to 1 against a European
+  man. (First published here as "1 to 20" and "1 to 12", which read as odds against her; the ratios favour her.)
+  The bones are those of an average
   European man (0.1 to 0.2 standard deviations from the mean) and about 2 standard deviations long for a
   woman. [44]
 - The aircraft has to vanish from the reef in the 35 to 37 hours between the last credible signal and the
@@ -91,7 +93,8 @@ the working is in brackets.
   of 244 earlier official messages holds its number or its distinctive words. [45]
 - But its ordinary words were on the air from the search itself in that hour. Inside the hour of the
   reception the Itasca keyed, for the first time, a call to the aircraft with the words KHAQQ, HOWLAND and
-  NORTH in it, and her own bearing from Howland as the hour began was 281 degrees true. The call asked
+  NORTH in it. (Her own bearing from Howland as the hour began was 281 degrees true, but that number was never
+  sent and is a coincidence with no mechanism; see the correction in section 48.) The call asked
   whether the aircraft was north or south of Howland; the message says north twice, and Gardner is south.
   The distinctive words (HOLD WITH US MUCH LONGER, ABOVE WATER, SHUT OFF) still have no source. [48]
 - The one credible reception that names a reef was heard a day after "reef" was in print. On Saturday 3 July
@@ -1502,7 +1505,7 @@ trouser inseam) and 12.50 mm (from height). The humerus and radius were read off
 shirt sleeve, scaled from an oil can; the paper says the points cannot be located exactly and gives no error.
 With those errors left in, the chance that her estimate lands as close as it did, if the bones are hers:
 
-| error on each arm bone | chance of a match this close if the bones are hers | ratio against everyone (the paper's comparison) | against a European man | against a European woman |
+| error on each arm bone | chance of a match this close if the bones are hers | ratio for Earhart, against everyone (the paper's comparison) | for Earhart, against a European man | for Earhart, against a European woman |
 |---|---|---|---|---|
 | 3 mm | 6.0% | 21 | 12 | 98 |
 | 5 mm | 3.1% | 11 | 7 | 54 |
@@ -1512,8 +1515,10 @@ With those errors left in, the chance that her estimate lands as close as it did
 (Tibia error 8.53 mm; with 12.50 mm every ratio is about 30% lower. The first ratio is the paper's rank
 form; the two by sex are ratios of probability density, which is steadier with few skeletons.)
 
-So the same test with its error left in gives a ratio of about 1 to 20, not 84 to 154, and against a European
-man it is 1 to 12. The match is closer than her own estimate could be expected to come.
+So the same test with its error left in gives a ratio of at most about 20 to 1 in her favour, not 84 to 154,
+and against a European man at most 12 to 1. Every row is above 1: the bones still lean her way, by much less
+than published. (This paragraph first said "1 to 20" and "1 to 12", which reverses the direction; corrected
+14 December 2026.) The match is closer than her own estimate could be expected to come.
 
 **Why the ratio against a man is small.** The three bones are those of an average European man: they sit
 0.16, 0.09 and 0.19 standard deviations above the mean of the 373 European men in the file. For a woman they
@@ -1698,6 +1703,13 @@ bore 281 from Howland (within 3 degrees) in 4.5% of the week. For comparison, se
 Gardner's distance from the equator at 2%, and to any of Gardner's five readings at 8%. The two coincidences
 are the same size. The Gardner reading needs the word NORTH explained away; the Itasca reading comes with the
 words that were being sent.
+
+*Correction (14 December 2026).* The number half of this is weaker than the paragraph above makes it. The
+Itasca's bearing from Howland was never sent: no log has her keying it, and a listener could not have heard
+it. It was found by trying five readings of three ships, and that search turns up a hit 22% of the time.
+There is no path from that bearing to the text. So the bearing is a coincidence with no mechanism, and it
+carries no weight against Gardner. The word matches (CALL, KHAQQ, HOWLAND, NORTH, keyed inside the hour) are
+the part of this section that counts.
 
 **What this does not show.** The Itasca's log does not record her sending the number, and the distinctive
 words of the text (BEYOND, DONT HOLD WITH US MUCH LONGER, ABOVE WATER, SHUT OFF) are in no logged
@@ -2078,7 +2090,11 @@ at 1744, 7 at 1815, 14 at 1912 and 21 at 2013 for the sunspot number of mid-1937
 - A ground wave rises whenever the aircraft is closer than it was at 1815, by up to 32 dB.
 
 So the strength log behaves as a ground wave does and not as a sky wave does. That supports the mechanism
-behind the "close" reading and goes against the "donut". It does not confirm the 100-mile figure itself.
+behind the "close" reading and goes against the "donut". It does not confirm the 100-mile figure itself. Two
+further limits (added 14 December 2026): the test is anchored on the distances the crew gave at 1744 and 1815,
+which are the navigator's own reckoning and would be wrong if he was lost, and the rise it rests on is one
+step, 4 to 5, on an operator's ear scale. It rules out a pure sky wave at 80 to 210 nm. It does not by itself
+put the aircraft near.
 
 **What each reading does to the map** (share of the probability remaining after the sonar searches, in
 three candidate areas that together cover 6,900 sq nm; grey cells left out):

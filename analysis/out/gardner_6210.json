@@ -744,6 +744,11 @@
   }
  ],
  "chance_of_silence_if_calling_on_6210_to_gardner": 0.0072,
+ "chance_of_silence_with_the_channel_test": {
+  "prior channel works 0.3": 0.891,
+  "prior channel works 0.5": 0.782,
+  "prior channel works 0.7": 0.603
+ },
  "from_2115_only": {
   "rates_from_1745": 0.0112,
   "rates_from_the_whole_night": 0.0179

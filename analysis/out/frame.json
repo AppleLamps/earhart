@@ -107,72 +107,72 @@
   "frame_sq_nm_on_the_grid": 5384,
   "mosaic_inside_the_frame_sq_nm": 3470,
   "bare_inside_the_frame_sq_nm": 1914,
-  "share_of_the_map_before_any_sonar_inside_the_frame": 0.47,
-  "share_of_what_remains_inside_the_frame": 0.24,
-  "share_of_what_remains_on_the_bare_part": 0.142,
-  "share_of_what_remains_outside_the_frame": 0.76,
-  "the_same_sq_nm_chosen_freely_holds": 0.225,
+  "share_of_the_map_before_any_sonar_inside_the_frame": 0.334,
+  "share_of_what_remains_inside_the_frame": 0.153,
+  "share_of_what_remains_on_the_bare_part": 0.091,
+  "share_of_what_remains_outside_the_frame": 0.847,
+  "the_same_sq_nm_chosen_freely_holds": 0.151,
   "bare_part_by_latitude": {
    "north of 60 nm": {
     "sq_nm": 321,
-    "share": 0.032
+    "share": 0.022
    },
    "20 to 60 nm north": {
     "sq_nm": 362,
-    "share": 0.038
+    "share": 0.025
    },
    "20 nm south to 20 nm north (round Howland)": {
     "sq_nm": 788,
-    "share": 0.042
+    "share": 0.025
    },
    "south of 20 nm south": {
     "sq_nm": 444,
-    "share": 0.029
+    "share": 0.019
    }
   }
  },
  "by_reading_of_strength_5": {
   "within 20 nm": {
-   "share_of_what_remains_on_the_bare_part": 0.433,
-   "the_same_sq_nm_chosen_freely_holds": 0.682,
-   "share_outside_the_frame": 0.371,
-   "bare_part_round_howland": 0.258,
-   "bare_part_20_to_60_nm_north": 0.031
+   "share_of_what_remains_on_the_bare_part": 0.241,
+   "the_same_sq_nm_chosen_freely_holds": 0.367,
+   "share_outside_the_frame": 0.638,
+   "bare_part_round_howland": 0.122,
+   "bare_part_20_to_60_nm_north": 0.029
   },
   "within 40 nm": {
-   "share_of_what_remains_on_the_bare_part": 0.205,
-   "the_same_sq_nm_chosen_freely_holds": 0.394,
-   "share_outside_the_frame": 0.647,
-   "bare_part_round_howland": 0.089,
-   "bare_part_20_to_60_nm_north": 0.041
+   "share_of_what_remains_on_the_bare_part": 0.127,
+   "the_same_sq_nm_chosen_freely_holds": 0.214,
+   "share_outside_the_frame": 0.789,
+   "bare_part_round_howland": 0.046,
+   "bare_part_20_to_60_nm_north": 0.029
   },
   "within 60 nm": {
-   "share_of_what_remains_on_the_bare_part": 0.162,
-   "the_same_sq_nm_chosen_freely_holds": 0.284,
-   "share_outside_the_frame": 0.721,
-   "bare_part_round_howland": 0.059,
-   "bare_part_20_to_60_nm_north": 0.038
+   "share_of_what_remains_on_the_bare_part": 0.103,
+   "the_same_sq_nm_chosen_freely_holds": 0.171,
+   "share_outside_the_frame": 0.828,
+   "bare_part_round_howland": 0.032,
+   "bare_part_20_to_60_nm_north": 0.026
   },
   "within 87 nm": {
-   "share_of_what_remains_on_the_bare_part": 0.141,
-   "the_same_sq_nm_chosen_freely_holds": 0.23,
-   "share_outside_the_frame": 0.76,
-   "bare_part_round_howland": 0.042,
-   "bare_part_20_to_60_nm_north": 0.038
+   "share_of_what_remains_on_the_bare_part": 0.091,
+   "the_same_sq_nm_chosen_freely_holds": 0.154,
+   "share_outside_the_frame": 0.848,
+   "bare_part_round_howland": 0.025,
+   "bare_part_20_to_60_nm_north": 0.025
   },
   "no limit": {
-   "share_of_what_remains_on_the_bare_part": 0.112,
-   "the_same_sq_nm_chosen_freely_holds": 0.206,
-   "share_outside_the_frame": 0.814,
-   "bare_part_round_howland": 0.029,
-   "bare_part_20_to_60_nm_north": 0.031
+   "share_of_what_remains_on_the_bare_part": 0.076,
+   "the_same_sq_nm_chosen_freely_holds": 0.15,
+   "share_outside_the_frame": 0.875,
+   "bare_part_round_howland": 0.018,
+   "bare_part_20_to_60_nm_north": 0.022
   },
   "within 20 nm at 1928 only": {
-   "share_of_what_remains_on_the_bare_part": 0.24,
-   "the_same_sq_nm_chosen_freely_holds": 0.388,
-   "share_outside_the_frame": 0.619,
-   "bare_part_round_howland": 0.105,
-   "bare_part_20_to_60_nm_north": 0.04
+   "share_of_what_remains_on_the_bare_part": 0.145,
+   "the_same_sq_nm_chosen_freely_holds": 0.226,
+   "share_outside_the_frame": 0.768,
+   "bare_part_round_howland": 0.056,
+   "bare_part_20_to_60_nm_north": 0.029
   }
  }
 }
